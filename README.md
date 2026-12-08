@@ -28,7 +28,7 @@ I've built multi-account landing zones for the Canada Border Services Agency, mi
 ---
 
 ### 🚧 What I’m Working On
-- ☸️ Building a **GitOps microservices platform on Amazon EKS**: Terraform for the infrastructure, Argo CD deploying Helm releases from Git
+- 🔐 Extending my **[secure EKS platform](https://github.com/abdiarale86/aws-eks-gitops-microservices-platform)** with SLSA provenance and canary releases
 - 🧪 Growing my **[Kubernetes Lab](https://github.com/abdiarale86/kubernetes-lab)**: hands-on exercises for scaling, draining nodes, rolling updates and crash loops, all tested in CI on kind
 
 ---
@@ -66,11 +66,11 @@ A three-tier AWS platform in eight reusable Terraform modules: multi-AZ VPC, cha
 <tr>
 <td width="50%" valign="top">
 
-### ☸️ [GitOps Microservices on EKS](https://github.com/abdiarale86/aws-eks-gitops-microservices-platform) · *in progress*
+### ☸️ [Secure GitOps Platform on EKS](https://github.com/abdiarale86/aws-eks-gitops-microservices-platform)
 
-An Amazon EKS platform for Google’s Online Boutique demo. Terraform provisions the infrastructure, and Argo CD deploys Helm releases from Git.
+Amazon EKS platform where the cluster only runs images this repo’s pipeline built, scanned, signed and gave an SBOM. Kyverno rejects everything else, even `kubectl apply`. Terraform builds AWS; Argo CD deploys from Git.
 
-**Terraform · Amazon EKS · Argo CD · Helm**
+**Terraform · EKS · Argo CD · Kyverno · cosign · Syft · Trivy**
 
 </td>
 <td width="50%" valign="top">
